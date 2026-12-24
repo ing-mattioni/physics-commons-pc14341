@@ -1,0 +1,22 @@
+Part 2, constants of the analytic part: 42 of 42 hold
+d=   2 2j=   1: O ok N ok S ok P3 ok T ok A ok J ok | min Y_n/(y_0 c_n) = n/a | (d-1)(d(g0-g1)-2) = 0.0000 | 0s
+d=   3 2j=   2: O ok N ok S ok P3 ok T ok A ok J ok | min Y_n/(y_0 c_n) = 1.17082039 at n=2 | (d-1)(d(g0-g1)-2) = 1.0804 | 0s
+d=   4 2j=   3: O ok N ok S ok P3 ok T ok A ok J ok | min Y_n/(y_0 c_n) = 1.08566987 at n=2 | (d-1)(d(g0-g1)-2) = 2.1959 | 0s
+d=   5 2j=   4: O ok N ok S ok P3 ok T ok A ok J ok | min Y_n/(y_0 c_n) = 1.05085505 at n=2 | (d-1)(d(g0-g1)-2) = 2.9374 | 0s
+d=   6 2j=   5: O ok N ok S ok P3 ok T ok A ok J ok | min Y_n/(y_0 c_n) = 1.07150203 at n=5 | (d-1)(d(g0-g1)-2) = 3.2829 | 0s
+d=  25 2j=  24: O ok N ok S ok P3 ok T ok A ok J ok | min Y_n/(y_0 c_n) = 1.00187840 at n=24 | (d-1)(d(g0-g1)-2) = 2.1589 | 0s
+d=  50 2j=  49: O ok N ok S ok P3 ok T ok A ok J ok | min Y_n/(y_0 c_n) = 1.00043087 at n=49 | (d-1)(d(g0-g1)-2) = 2.0679 | 0s
+d=  75 2j=  74: O ok N ok S ok P3 ok T ok A ok J ok | min Y_n/(y_0 c_n) = 1.00018661 at n=74 | (d-1)(d(g0-g1)-2) = 2.0433 | 0s
+d= 100 2j=  99: O ok N ok S ok P3 ok T ok A ok J ok | min Y_n/(y_0 c_n) = 1.00010367 at n=99 | (d-1)(d(g0-g1)-2) = 2.0318 | 1s
+d= 125 2j= 124: O ok N ok S ok P3 ok T ok A ok J ok | min Y_n/(y_0 c_n) = 1.00006586 at n=124 | (d-1)(d(g0-g1)-2) = 2.0252 | 1s
+d= 150 2j= 149: O ok N ok S ok P3 ok T ok A ok J ok | min Y_n/(y_0 c_n) = 1.00004551 at n=149 | (d-1)(d(g0-g1)-2) = 2.0208 | 3s
+d= 175 2j= 174: O ok N ok S ok P3 ok T ok A ok J ok | min Y_n/(y_0 c_n) = 1.00003332 at n=174 | (d-1)(d(g0-g1)-2) = 2.0177 | 4s
+d= 200 2j= 199: O ok N ok S ok P3 ok T ok A ok J ok | min Y_n/(y_0 c_n) = 1.00002545 at n=199 | (d-1)(d(g0-g1)-2) = 2.0154 | 7s
+d= 225 2j= 224: O ok N ok S ok P3 ok T ok A ok J ok | min Y_n/(y_0 c_n) = 1.00002007 at n=224 | (d-1)(d(g0-g1)-2) = 2.0137 | 10s
+d= 250 2j= 249: O ok N ok S ok P3 ok T ok A ok J ok | min Y_n/(y_0 c_n) = 1.00001623 at n=249 | (d-1)(d(g0-g1)-2) = 2.0123 | 15s
+d= 275 2j= 274: O ok N ok S ok P3 ok T ok A ok J ok | min Y_n/(y_0 c_n) = 1.00001339 at n=274 | (d-1)(d(g0-g1)-2) = 2.0111 | 21s
+d= 299 2j= 298: O ok N ok S ok P3 ok T ok A ok J ok | min Y_n/(y_0 c_n) = 1.00001132 at n=298 | (d-1)(d(g0-g1)-2) = 2.0102 | 28s
+Part 1 for d = 2..299: ALL PASS; smallest Y_n/(y_0 c_n) = 1.00001132 at d=299, n=298
+Part 3, d=300: O ok N ok S ok P3 ok T ok A ok J ok X ok | min Y_n/(y_0 c_n) = 1.00001124 at n=299 | 28s
+Part 3, d=340: O ok N ok S ok P3 ok T ok A ok J ok X ok | min Y_n/(y_0 c_n) = 1.00000874 at n=339 | 29s
+RESULT: ALL PASS

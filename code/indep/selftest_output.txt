@@ -1,0 +1,150 @@
+[PASS] unmodified claims pass at d=[3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 24, 40, 64, 299] 
+
+Order of the eigenvalues
+[REJECTED] unsorted (x = 0,1,2,...), check 'sorted order'
+    rejected at 18/18 d
+    e.g. d=3 D_1>D_0: certified false, difference [-2.28824561127 +/- 7.38e-13]
+[NOT REJECTED] unsorted (x = 0,1,2,...), check N
+    rejected at 0/18 d, not at d=[3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 24, 40, 64, 299]
+[REJECTED] sorted by increasing modulus, check 'sorted order'
+    rejected at 18/18 d
+    e.g. d=3 D_1>D_0: certified false, difference [-0.874032048898 +/- 3.58e-13]
+[PARTLY REJECTED] sorted by increasing modulus, check N
+    rejected at 17/18 d, not at d=[3]
+    e.g. d=4 n=2: certified false, difference [-0.183899503482 +/- 4.99e-13]
+
+Claim N
+[NOT REJECTED] c_n = sqrt(n(d-n)/d), check N -- smaller than the true c_n, so N becomes weaker
+    rejected at 0/18 d, not at d=[3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 24, 40, 64, 299]
+[REJECTED] c_n = sqrt(n(d-n)/d), check 'N at n=d-1 is g(0)-g(1)>2/d'
+    rejected at 18/18 d
+    e.g. d=3 n=d-1: certified false, residual [0.193429587566 +/- 4.11e-13]
+[REJECTED] c_n = sqrt(n), check N
+    rejected at 18/18 d
+    e.g. d=3 n=2: certified false, difference [-0.256558927119 +/- 4.18e-13]
+[REJECTED] y_0 = 2.1 on the right-hand side, check N
+    rejected at 18/18 d
+    e.g. d=3 n=2: certified false, difference [-0.865846942119 +/- 2.78e-13]
+[PARTLY REJECTED] y_0 = 2.1 in every Y_n, check N -- at n=d-1 both sides move together
+    rejected at 3/18 d, not at d=[3, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 24, 40, 64, 299]
+    e.g. d=4 n=2: certified false, difference [-0.00713663388528 +/- 2.31e-15]
+[REJECTED] y_0 = 2.1 in every Y_n, check Y_d = 0
+    rejected at 18/18 d
+    e.g. d=3 Y_d: certified false, residual [1.04590744661 +/- 5.41e-13]
+[REJECTED] factor 1.001, n = d-1 only, d = 299
+    rejected at 1/1 d
+    e.g. d=299 n=298: certified false, difference [-0.00197072186996 +/- 2.96e-15]
+    all n rejected with 1.001 at d=299: [298]
+[PARTLY REJECTED] factor 1.001, all n -- for small d the true margin is larger than 0.001
+    rejected at 3/18 d, not at d=[3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 24]
+    e.g. d=40 n=39: certified false, difference [-0.000609932221495 +/- 5.16e-17]
+[REJECTED] factor 1.0000114, d = 299
+    rejected at 1/1 d
+    e.g. d=299 n=298: certified false, difference [-1.62449233690e-7 +/- 3.82e-19]
+    sharpness: factor 1.0000113 at d=299 still passes
+
+Definition of Delta
+[REJECTED] beta_L replaced by b_L, check of the two definitions
+    rejected at 14/14 d
+    e.g. d=3 L=1 x=0: certified false, CG sign 1 square 1/2, beta^2 Q^2 = 1/4
+[REJECTED] beta_L replaced by b_L, check S
+    rejected at 14/14 d
+    e.g. d=3 sum of squares: certified false, residual [-2.00000000000 +/- 1e-16]
+[REJECTED] beta_L replaced by b_L in w_L, check A1
+    rejected at 18/18 d
+    e.g. d=3: certified false, residual [1.28824561127 +/- 7.38e-13]
+[NOT REJECTED] beta_L replaced by b_L, check N
+    rejected at 0/14 d, not at d=[3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+[REJECTED] signs of the CG coefficients dropped, check S
+    rejected at 18/18 d
+    e.g. d=3 trace: certified false, residual [3.52239866915 +/- 2.02e-12]
+[REJECTED] prefactor 1/(d+1) instead of 1/d, check S
+    rejected at 18/18 d
+    e.g. d=3 trace: certified false, residual [-0.250000000000 +/- 1e-17]
+[REJECTED] one Clebsch-Gordan sign flipped, all 1459 single flips, d=3..16
+    flips not rejected, by check: definitions of Delta 0, S 0, O 307, N 901
+[REJECTED] g without the sign (-1)^x, check O
+    rejected at 18/18 d
+    e.g. d=3 g(1)>g(2): certified false, difference [-0.874032048898 +/- 3.58e-13]
+[REJECTED] g(1) and g(2) exchanged, check O
+    rejected at 18/18 d
+    e.g. d=3 g(1)>g(2): certified false, difference [-0.567486391215 +/- 3.90e-13]
+[REJECTED] lower bound 2 in P3
+    rejected at 18/18 d
+    e.g. d=3 lower: certified false, difference [-0.432513608785 +/- 3.90e-13]
+[REJECTED] upper bound 2d/(d+1) in P3
+    rejected at 18/18 d
+    e.g. d=3 upper: certified false, difference [-0.0674863912146 +/- 1.08e-14]
+
+Identities T and A, kappa
+[REJECTED] T1 with right-hand side 2d^2/(d+2)
+    rejected at 18/18 d
+    e.g. d=3: certified false, 4.5 vs 18/5
+[REJECTED] T2 with B_N instead of B_{N+1}
+    rejected at 18/18 d
+    e.g. d=3: certified false, difference 15/7
+[REJECTED] T3 reversed
+    rejected at 18/18 d
+    e.g. d=3 L=1: certified false, B^2-b = 1/98
+[REJECTED] T3 with B_L^4 >= b_L
+    rejected at 18/18 d
+    e.g. d=3 L=1: certified false, B^2-b = -1151/4802
+[REJECTED] A1 with 1/d instead of 1/N
+    rejected at 18/18 d
+    e.g. d=3: certified false, residual [0.762748537090 +/- 2.46e-13]
+[REJECTED] A2 with kappa_0 instead of kappa_L
+    rejected at 18/18 d
+    e.g. d=3: certified false, residual [0.454126292346 +/- 1.48e-13]
+[REJECTED] A3 with 2N(g(1)+g(2)) instead of 2(N-1)(g(1)+g(2))
+    rejected at 18/18 d
+    e.g. d=3: certified false, residual [-3.49612819559 +/- 5.69e-13]
+[REJECTED] kappa with 5d^2 instead of 4d^2
+    rejected at 18/18 d
+    e.g. d=3 L=0: certified false
+
+Inequality J
+[REJECTED] lower (Jensen) bound reversed
+    rejected at 18/18 d
+    e.g. d=3 lower bound: certified false, difference [-0.222870972081 +/- 1.32e-13]
+[REJECTED] upper (secant) bound reversed
+    rejected at 18/18 d
+    e.g. d=3 upper bound: certified false, difference [-0.0466690944068 +/- 2.91e-14]
+[REJECTED] bound on kappa(Lambda) reversed
+    rejected at 18/18 d
+    e.g. d=3 bound on kappa(Lambda): certified false, difference [-0.0139552945721 +/- 1.34e-14]
+
+Constants, Part 3, certificate
+[REJECTED] Part 2, 2.00002 -> 2.00001
+    4d/(2d^2-1) <= 2.00002/d: certified false, difference -3.7039095e-09
+[REJECTED] Part 2, 0.6538 -> 0.6537
+    16/sqrt(599) <= 0.6538: certified false, difference [-4.2277156e-5 +/- 3.50e-13]
+[REJECTED] Part 2, 2.654 -> 2.6538
+    2.00002+0.6538 <= 2.654: certified false, difference -2e-05
+[REJECTED] Part 2, 1.9844 -> 1.9845
+    2-4.654/300 >= 1.9844: certified false, difference -1.3333333e-05
+[REJECTED] Part 2, 1.4432 -> 1.4433
+    54.6752-53.232 = 1.4432: certified false, 902/625 vs 14433/10000
+[REJECTED] Part 2, sqrt(17) -> sqrt(16.5)
+    2(2d+1)(d+1)/(d(d-4)) < sqrt(17): certified false, difference [-0.012327645 +/- 4.72e-10]
+[REJECTED] Part 2, reach 31 -> 51 for theta = 0.63
+    q(0.63) >= 31: certified false, difference -0.78490744
+[REJECTED] Part 2, theta = 0.63 already at m = 4
+    m=4: theta >= 2/(sqrt(m)+1): certified false, difference [-0.036666667 +/- 3.34e-10]
+[REJECTED] Part 2, theta = 0.61 instead of 0.63
+    m=5: theta >= 2/(sqrt(m)+1): certified false, difference [-0.0080339887 +/- 5.00e-11]
+[REJECTED] Part 3, P >= 4-4/d at d=300: certified false, difference [-3.35962770588e-5 +/- 2.44e-17]
+[REJECTED] Part 3, g(1) >= 2-3/d at d=300: certified false, difference [-2.80032291514e-5 +/- 1.53e-17]
+[REJECTED] certificate values altered by 1e-9 (each key), or n altered
+
+SUMMARY
+REJECTED: 41
+PARTLY REJECTED: 3
+    sorted by increasing modulus, check N
+    y_0 = 2.1 in every Y_n, check N
+    factor 1.001, all n
+NOT REJECTED: 3
+    unsorted (x = 0,1,2,...), check N
+    c_n = sqrt(n(d-n)/d), check N
+    beta_L replaced by b_L, check N
+Remark on the specification: P3 at d=2 as an equality, lower side: g(0)=2d/(d+1): certified false, residual [0.0326920704511 +/- 5.32e-15]
+Remark on the specification: P3 at d=2 as an equality, upper side: g(0)=2sqrt(d/(d+1)): certified false, residual [-0.266967758071 +/- 1.35e-14]
