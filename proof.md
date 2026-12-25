@@ -14,6 +14,19 @@ The set of these states is invariant under unitary conjugation and the smallest 
 
 The proof is analytic for $d\ge300$ and uses a certified computation for $3\le d\le299$ (section 3).
 
+## Earlier work
+
+The preprint [WH] of X. Wang and X. Hou (public since 27 November 2026), which we did not know when this note was written, already contains:
+
+- the equivalence of the Theorem with the inequalities (N) of section 1 ([WH], Theorem 2; Lemma 1 below);
+- the tight inequality $\Delta_{j,j}+\Delta_{j,j-1}>\frac2d$ for every $d\ge3$ ([WH], Theorem 3(c); section 2.2 below proves it for $d\ge300$);
+- the Theorem for $j\le9$ ([WH], Theorem 3(d));
+- the Theorem for every spin under the assumption $\Delta_{j,j-1}\le\Delta_{j,m}\le\Delta_{j,j}$ for all $m$ ([WH], Theorem 3(e)); [WH] leaves this assumption open for $j\ge\frac{19}{2}$.
+
+That assumption is part of the ordering (W1) of section 0, proved later in PC-14342 (the sign part of (W1) is also [WH], Theorem 3(a)). So [WH], Theorem 3(e), together with (W1), already gives the Theorem for every spin.
+
+What this note adds is the completion of the conjecture for all spins, with a separate proof of (N) from (W1): sections 2.1–2.3 for $d\ge300$ (Jensen and chord bounds for the function $\kappa$ of PC-14342, and $\sum_m\Delta_{j,m}^2=d$) and a certified computation for $d\le299$. Of [WH] we read the manuscript, where the proofs are sketches backed by a Lean formalisation; we did not check that formalisation.
+
 ## 0. Inputs
 
 **[W]** is the proof note of PC-14342 (`proof.md` of github.com/ing-mattioni/physics-commons-pc14342, commit `9bd3cfe`). We keep its notation: $N=2j$, $x=j-\mu\in\{0,\dots,N\}$, $\lambda_L=L(L+1)$, $b_L=\prod_{i\le L}\frac{d-i}{d+i}$, $\beta_L=\sqrt{b_L}$, $\Delta(x)=\Delta_{j,j-x}$, $g(x)=(-1)^x\Delta(x)$. From [W] we use:
@@ -38,7 +51,7 @@ $$Y_n=\frac nd+\sum_{k=0}^{n-1}g(2k+1)\ \ (n\le n_-),\qquad Y_{d-s}=\sum_{k=0}^{
 
 **Lemma 1.** Suppose that
 $$Y_n\ \ge\ Y_1\,c_n\qquad(1\le n\le d-1). \tag{N}$$
-Then the Theorem holds. (Conversely, if (N) fails for some $n$, the spectrum $(\frac1n,\dots,\frac1n,0,\dots,0)$ violates the formula at $w=\frac1d-\frac{Y_n}{n}$.)
+Then the Theorem holds. (Conversely, if (N) fails for some $n$, the spectrum $(\frac1n,\dots,\frac1n,0,\dots,0)$ violates the formula at $w=\frac1d-\frac{Y_n}{n}$.) This equivalence is [WH], Theorem 2, where (N) is the criterion $(\star)$.
 
 *Proof.* Let $v_n=(\frac1n,\dots,\frac1n,0,\dots,0)$ ($n$ non-zero entries) and write $p=\sum_{n=1}^da_nv_n$ with $a_n=n(p_n-p_{n+1})\ge0$ ($p_{d+1}=0$), $\sum_na_n=1$. Then $\sum_ip_iD_{i-1}=\sum_na_n\bigl(\frac1d-\frac{Y_n}{n}\bigr)$, so $p$ is AWB($w$) iff
 $$\sum_{n<d}a_n\,\frac{Y_n}{n}\le H:=\tfrac1d-w .$$
@@ -65,7 +78,7 @@ For $d\ge300$: $q(0.85)\ge25$ and $q(0.63)\ge50$ ($q$ is proportional to $d$).
 
 ### 2.2 The case $n=d-1$: $g(0)-g(1)\ge\frac2d$
 
-By (1), (N) for $n=d-1$ reads $g(0)-\frac1d\ge g(1)+\frac1d$.
+By (1), (N) for $n=d-1$ reads $g(0)-\frac1d\ge g(1)+\frac1d$. [WH], Theorem 3(c), proves this inequality for every $d\ge3$ by other means; the proof below is independent of it.
 
 Put $P=g(0)+g(1)$. By (W2), $\sum_Lw_L\lambda_L=(Mg)(0)=NP$ and
 $$\sum_Lw_L\lambda_L^2=(M^2g)(0)=N\bigl[2N\,P+2(N-1)\,(g(1)+g(2))\bigr].$$
@@ -116,3 +129,4 @@ Observation, not used: in the computed range the tightest case is $n=d-1$ for ev
 
 - J. Denis, J. Davis, R. B. Mann, J. Martin, Quantum 8, 1550 (2024), arXiv:2304.09006: Proposition 1 (the criterion), Conjecture 1 (the statement proved here).
 - [W] Proof note of PC-14342, github.com/ing-mattioni/physics-commons-pc14342 (Physics Commons issue 6934); the ordering is also proved in Physics Commons issue 6920.
+- [WH] X. Wang and X. Hou, *Exact Outradii of Absolutely Wigner-Bounded Polytopes and Sharp Purity Thresholds for Spin Wigner Positivity*, Zenodo, https://doi.org/10.5281/zenodo.24581225 (version 2.0.0, 27 November 2026): Theorems 2 and 3. Read: the manuscript source at tag `v2.0.0` of github.com/vexpaer/spin-wigner-purity-bounds, the repository the Zenodo record points to.

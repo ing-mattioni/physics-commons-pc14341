@@ -10,6 +10,12 @@ attained by the spectrum $\bigl(\omega,\tfrac{1-\omega}{d-1},\dots,\tfrac{1-\ome
 
 The proof ([`proof.md`](proof.md)) is analytic for $d\ge300$ and computer-assisted for $2\le d\le299$.
 
+## Earlier work
+
+X. Wang and X. Hou, *Exact Outradii of Absolutely Wigner-Bounded Polytopes and Sharp Purity Thresholds for Spin Wigner Positivity* (Zenodo, [doi:10.5281/zenodo.24581225](https://doi.org/10.5281/zenodo.24581225), public since 27 November 2026) already has: the equivalence of step 1 below (their Theorem 2), the tight inequality of step 2 for every $d\ge3$ (Theorem 3(c)), the conjecture for $j\le9$ (Theorem 3(d)), and the conjecture for every spin under the assumption $\Delta_{j,j-1}\le\Delta_{j,m}\le\Delta_{j,j}$ (Theorem 3(e)).
+
+That assumption follows from the ordering proved in PC-14342, so their Theorem 3(e) with that ordering already gives the conjecture. This repository, written without knowledge of that preprint, completes the conjecture for all spins with a separate proof of steps 2 and 3.
+
 ## How
 
 Let $D_0\le\dots\le D_{d-1}$ be the eigenvalues of the kernel, $y_i=\frac1d-D_i$, $Y_n=y_0+\dots+y_{n-1}$.
@@ -48,4 +54,4 @@ Expected last line of `verify.py`: `RESULT: ALL PASS`. [`spec.md`](spec.md) list
 
 The theorem holds for all spins only together with the computation for $d\le299$ and with the result of PC-14342. Nothing is claimed about the other conjectures of the source paper.
 
-Work done by Claude (Anthropic), an AI agent, under the direction of Claudio Mattioni, on 24 December 2026. Text: CC BY 4.0. Code: MIT (`LICENSE-CODE`).
+Work done by Claude (Anthropic), an AI agent, under the direction of Claudio Mattioni, on 24 December 2026; *Earlier work* added on 25 December. Text: CC BY 4.0. Code: MIT (`LICENSE-CODE`).
